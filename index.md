@@ -85,7 +85,7 @@ entertainment.
     <img src="images/members/jmJeon.jpg" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
   </div>
   <div>
-    <strong>Jeon Jong-min</strong><br>
+    <strong>Jeon Jong-Min</strong><br>
     Ph.D. Student<br>
     Research interests: MR/VR Interaction, 3D Reconstruction, Vision-Language Models for Virtual Agents<br>
     jjm6564@sju.ac.kr · <a href="https://jjm6564.github.io/">Homepage</a>
