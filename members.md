@@ -14,7 +14,8 @@ permalink: /members/
   </div>
   <div>
     <strong>Choi Soo-Mi (최수미)</strong><br>
-    Professor, Department of Computer Science and Engineering, Sejong University<br>
+    Professor<br>
+    Department of Computer Science and Engineering, Sejong University<br>
     smchoi@sejong.ac.kr · <a href="https://prof.sejong.ac.kr/smchoi/index.do" target="_blank" rel="noopener">Homepage</a>
   </div>
 </div>
@@ -152,7 +153,17 @@ permalink: /members/
 
 ## B.S. Students
 
-*Currently, there are no undergraduate students in the lab.*
+<div class="member">
+  <div class="member-photo">
+    <img src="/images/members/hyun.jpg" alt="">
+  </div>
+  <div>
+    <strong>Kwak Hyeon-seung</strong><br>
+    B.S. Student<br>
+    Research interests: Extended Reality (XR), Human-Computer Interaction, MR/VR Interaction<br>
+    superhs1234@naver.com
+  </div>
+</div>
 
 ---
 

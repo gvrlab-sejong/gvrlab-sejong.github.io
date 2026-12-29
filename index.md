@@ -31,7 +31,7 @@ entertainment.
   <a class="stat" href="/publications/" style="text-decoration: none;"><span class="num" data-count="154">154</span><span class="label">SCI(E) Journal Papers</span></a>
   <a class="stat" href="/publications/" style="text-decoration: none;"><span class="num" data-count="67">67</span><span class="label">International Conference Papers</span></a>
   <a class="stat" href="/publications/" style="text-decoration: none;"><span class="num" data-count="128">128</span><span class="label">Patents</span></a>
-  <a class="stat" href="/members/" style="text-decoration: none;"><span class="num" data-count="10">10</span><span class="label">Lab Members</span></a>
+  <a class="stat" href="/members/" style="text-decoration: none;"><span class="num" data-count="11">11</span><span class="label">Lab Members</span></a>
 </div>
 
 <div class="lab-photo">
