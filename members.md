@@ -67,6 +67,18 @@ permalink: /members/
 
 <div class="member">
   <div class="member-photo">
+    <img src="/images/members/Rasoul.jpg" alt="">
+  </div>
+  <div>
+    <strong>Mousavi Seyyed Rasoul</strong><br>
+    Ph.D. Student<br>
+    Research interests: Extended Reality (XR), Human-Computer Interaction (HCI), 3D Scene Understanding, 3D Scene Graphs and Dynamic Scene Graphs, Embodied AI and AI Agents<br>
+    seyyedrasoulmousavi95@gmail.com · <a href="https://www.linkedin.com/in/rasoulmousavi/">LinkedIn</a>
+  </div>
+</div>
+
+<div class="member">
+  <div class="member-photo">
     <img src="/images/members/jmJeon.jpg" alt="">
   </div>
   <div>
