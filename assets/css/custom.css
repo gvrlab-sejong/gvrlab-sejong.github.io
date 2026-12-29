@@ -110,18 +110,8 @@ h1, h2, h3, section[id] { scroll-margin-top: 70px; }
 .member-prof .member-photo img { object-position: center top; }
 @media (max-width: 480px) { .member { grid-template-columns: 1fr; } }
 
-.prof-more { margin: 0 0 1.5rem; border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; }
-.prof-more summary {
   cursor: pointer; padding: 12px 0; font-weight: bold; color: var(--green); list-style: none;
 }
-.prof-more summary::-webkit-details-marker { display: none; }
-.prof-more summary::before { content: '+'; display: inline-block; width: 1.2em; transition: transform .25s var(--ease); }
-.prof-more[open] summary::before { transform: rotate(45deg); }
-.prof-more[open] { padding-bottom: 12px; }
-.prof-more[open] > *:not(summary) { animation: fadeDown .35s var(--ease); }
-@keyframes fadeDown { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
-.prof-more h4 { margin: 1rem 0 0.4rem; color: var(--teal); }
-.cv-table td:first-child { white-space: nowrap; color: var(--muted); width: 1%; }
 
 /* ---------- Publications ---------- */
 .pub-controls {
