@@ -10,10 +10,19 @@
     <meta name="theme-color" content="#157878">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/custom.css?v=' | append: site.github.build_revision | relative_url }}">
   </head>
   <body>
     <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <div class="topbar" aria-hidden="true">
+      <a class="topbar-title" href="{{ '/' | relative_url }}" tabindex="-1">GVR Lab</a>
+      <nav>
+        {% for item in site.nav %}
+          <a href="{{ item.url | relative_url }}" tabindex="-1"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
 
     <header class="page-header" role="banner">
       <h1 class="project-name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
@@ -33,5 +42,8 @@
         <span class="site-footer-credits">209 Neungdong-ro, Gwangjin-gu, Seoul 05006, Korea</span>
       </footer>
     </main>
+
+    <button type="button" id="to-top" class="to-top" aria-label="Back to top">&uarr;</button>
+    <script src="{{ '/assets/js/site.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>
   </body>
 </html>

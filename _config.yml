@@ -6,8 +6,6 @@ lang: en-US
 nav:
   - title: About
     url: /
-  - title: Research Projects
-    url: /research/
   - title: Members
     url: /members/
   - title: Publications
