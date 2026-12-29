@@ -1,3 +1,16 @@
 title: GVR Lab @ Sejong University
 description: The Graphics & Virtual Reality Lab at Sejong University
 theme: jekyll-theme-cayman
+lang: en-US
+
+nav:
+  - title: About
+    url: /
+  - title: Research Projects
+    url: /research/
+  - title: Members
+    url: /members/
+  - title: Publications
+    url: /publications/
+  - title: Contact Us
+    url: /contact/
