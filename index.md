@@ -94,7 +94,7 @@ entertainment.
 
 ---
 
-### Ph.D. Combined Program
+### Integrated M.S./Ph.D. Student
 
 <div style="display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center; margin-bottom: 20px;">
   <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden;">
