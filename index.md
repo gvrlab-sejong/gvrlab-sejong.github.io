@@ -94,7 +94,7 @@ entertainment.
 
 ---
 
-### Integrated M.S./Ph.D. Student
+### Integrated M.S./Ph.D. Students
 
 <div style="display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center; margin-bottom: 20px;">
   <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden;">
@@ -102,7 +102,7 @@ entertainment.
   </div>
   <div>
     <strong>Kim Phil-joong</strong><br>
-    Ph.D. Combined Program<br>
+    Integrated M.S./Ph.D. Student<br>
     Research interests: Extended Reality, Mixed Reality, HCI, On-device AI Integration for Immersive Environments<br>
     fjfo1010@naver.com
   </div>
@@ -114,7 +114,7 @@ entertainment.
   </div>
   <div>
     <strong>Do Thanh Trung</strong><br>
-    Ph.D. Combined Program<br>
+    Integrated M.S./Ph.D. Student<br>
     Research interests: Extended Reality, BCI, Virtual Agent<br>
     dothanhtrung0210@sju.ac.kr
   </div>
@@ -150,7 +150,7 @@ entertainment.
 
 ---
 
-### Master's Combined Program
+### Integrated B.S./M.S. Student
 
 <div style="display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center; margin-bottom: 20px;">
   <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden;">
@@ -158,7 +158,7 @@ entertainment.
   </div>
   <div>
     <strong>Seo Jeong-hoon</strong><br>
-    Master's Combined Program<br>
+    Integrated B.S./M.S. Student<br>
     Research interests: Extended Reality (XR), Human-AI Interaction, Multimodal Interaction, 3D Vision, Spatial Computing<br>
     tr774@naver.com · Instagram: <a href="https://instagram.com/_laurent.h_">@_laurent.h_</a>
   </div>
